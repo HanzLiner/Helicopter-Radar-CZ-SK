@@ -1,0 +1,8 @@
+# Skryjeme soubor s hesly a klíči
+.env
+
+# Skryjeme mezipaměť Pythonu (zbytečné soubory, co Windows tvoří)
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
